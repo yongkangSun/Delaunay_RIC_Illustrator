@@ -1,0 +1,182 @@
+{
+  "n": 5000,
+  "grand_self_time_s": 0.9170340800000001,
+  "categories": [
+    {
+      "category": "DCEL operators (split / flip / strip)",
+      "self_time_s": 0.29136246200000004,
+      "self_time_pct": 31.772261070166557,
+      "calls": 918137,
+      "top_functions": [
+        {
+          "name": "_vertex_point",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/dcel/mesh.py",
+          "self_time_s": 0.099462559,
+          "calls": 368103
+        },
+        {
+          "name": "flip_edge",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/dcel/mesh.py",
+          "self_time_s": 0.05435987900000001,
+          "calls": 14789
+        },
+        {
+          "name": "walk_around_vertex",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/dcel/mesh.py",
+          "self_time_s": 0.037562376,
+          "calls": 184590
+        }
+      ]
+    },
+    {
+      "category": "bucketing (locate / rebucket / link)",
+      "self_time_s": 0.22460534000000004,
+      "self_time_pct": 24.492583743452588,
+      "calls": 285281,
+      "top_functions": [
+        {
+          "name": "rebucket_after_flip",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/buckets.py",
+          "self_time_s": 0.09043578000000001,
+          "calls": 14780
+        },
+        {
+          "name": "rebucket_after_split",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/buckets.py",
+          "self_time_s": 0.050244713,
+          "calls": 5000
+        },
+        {
+          "name": "_unlink",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/buckets.py",
+          "self_time_s": 0.045613709,
+          "calls": 130250
+        }
+      ]
+    },
+    {
+      "category": "Python built-ins / runtime",
+      "self_time_s": 0.13048371000000003,
+      "self_time_pct": 14.22888340202144,
+      "calls": 1335509,
+      "top_functions": [
+        {
+          "name": "<built-in method builtins.abs>",
+          "file": "~",
+          "self_time_s": 0.039889478,
+          "calls": 713876
+        },
+        {
+          "name": "<method 'append' of 'list' objects>",
+          "file": "~",
+          "self_time_s": 0.035506497000000005,
+          "calls": 422436
+        },
+        {
+          "name": "<built-in method builtins.any>",
+          "file": "~",
+          "self_time_s": 0.028780063,
+          "calls": 44578
+        }
+      ]
+    },
+    {
+      "category": "geometry predicates (orient2d / in_circle / circumcircle)",
+      "self_time_s": 0.09783741400000001,
+      "self_time_pct": 10.668896187587706,
+      "calls": 267836,
+      "top_functions": [
+        {
+          "name": "orient2d",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/geometry/predicates.py",
+          "self_time_s": 0.062931421,
+          "calls": 223285
+        },
+        {
+          "name": "in_circle",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/geometry/predicates.py",
+          "self_time_s": 0.034905993,
+          "calls": 44551
+        }
+      ]
+    },
+    {
+      "category": "hull cleanup",
+      "self_time_s": 0.083583958,
+      "self_time_pct": 9.11459670070277,
+      "calls": 210957,
+      "top_functions": [
+        {
+          "name": "_hull_neighbors_simple_wedge",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/hull_cleanup.py",
+          "self_time_s": 0.065582102,
+          "calls": 26425
+        },
+        {
+          "name": "<genexpr>",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/hull_cleanup.py",
+          "self_time_s": 0.009345913,
+          "calls": 184317
+        },
+        {
+          "name": "_find_simple_bump",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/hull_cleanup.py",
+          "self_time_s": 0.008570658,
+          "calls": 10
+        }
+      ]
+    },
+    {
+      "category": "RIC main loop (insert / swap_test_loop)",
+      "self_time_s": 0.082151027,
+      "self_time_pct": 8.95833958537288,
+      "calls": 10010,
+      "top_functions": [
+        {
+          "name": "_swap_test_loop",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/ric.py",
+          "self_time_s": 0.074312562,
+          "calls": 5009
+        },
+        {
+          "name": "insert",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/ric.py",
+          "self_time_s": 0.005836937,
+          "calls": 5000
+        },
+        {
+          "name": "triangulate",
+          "file": "/Users/johnnnysun/MyFile/Ph.D/2026 spring SUNY/CSE 555 Computational Geometry/project/code/experiments/analysis_backend/triangulation/ric.py",
+          "self_time_s": 0.0020015280000000002,
+          "calls": 1
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "self_time_s": 0.007010169,
+      "self_time_pct": 0.7644393106960649,
+      "calls": 64588,
+      "top_functions": [
+        {
+          "name": "__init__",
+          "file": "<string>",
+          "self_time_s": 0.004668915,
+          "calls": 59584
+        },
+        {
+          "name": "_randbelow_with_getrandbits",
+          "file": "/opt/homebrew/Cellar/python@3.13/3.13.0_1/Frameworks/Python.framework/Versions/3.13/lib/python3.13/random.py",
+          "self_time_s": 0.0013539700000000001,
+          "calls": 4999
+        },
+        {
+          "name": "shuffle",
+          "file": "/opt/homebrew/Cellar/python@3.13/3.13.0_1/Frameworks/Python.framework/Versions/3.13/lib/python3.13/random.py",
+          "self_time_s": 0.000969201,
+          "calls": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1082 @@
+{
+  "n": 1000,
+  "trials": 30,
+  "rows": [
+    {
+      "kind": "uniform",
+      "seed": 0,
+      "time_s": 0.06107049999991432,
+      "flips": 2867,
+      "cleanup_flips": 1,
+      "incircle_tests": 8710,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "uniform",
+      "seed": 1,
+      "time_s": 0.0700395840103738,
+      "flips": 2949,
+      "cleanup_flips": 1,
+      "incircle_tests": 8873,
+      "triangles": 1979,
+      "hull_size": 19
+    },
+    {
+      "kind": "uniform",
+      "seed": 2,
+      "time_s": 0.061156833020504564,
+      "flips": 2900,
+      "cleanup_flips": 3,
+      "incircle_tests": 8768,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "uniform",
+      "seed": 3,
+      "time_s": 0.06792541698087007,
+      "flips": 2958,
+      "cleanup_flips": 3,
+      "incircle_tests": 8890,
+      "triangles": 1977,
+      "hull_size": 21
+    },
+    {
+      "kind": "uniform",
+      "seed": 4,
+      "time_s": 0.059546083968598396,
+      "flips": 2938,
+      "cleanup_flips": 1,
+      "incircle_tests": 8853,
+      "triangles": 1979,
+      "hull_size": 19
+    },
+    {
+      "kind": "uniform",
+      "seed": 5,
+      "time_s": 0.06162158300867304,
+      "flips": 2898,
+      "cleanup_flips": 3,
+      "incircle_tests": 8776,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "uniform",
+      "seed": 6,
+      "time_s": 0.06165612500626594,
+      "flips": 2921,
+      "cleanup_flips": 5,
+      "incircle_tests": 8818,
+      "triangles": 1978,
+      "hull_size": 20
+    },
+    {
+      "kind": "uniform",
+      "seed": 7,
+      "time_s": 0.061012291989754885,
+      "flips": 2970,
+      "cleanup_flips": 2,
+      "incircle_tests": 8917,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "uniform",
+      "seed": 8,
+      "time_s": 0.06077520898543298,
+      "flips": 2918,
+      "cleanup_flips": 4,
+      "incircle_tests": 8816,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "uniform",
+      "seed": 9,
+      "time_s": 0.057038041995838284,
+      "flips": 2858,
+      "cleanup_flips": 1,
+      "incircle_tests": 8694,
+      "triangles": 1979,
+      "hull_size": 19
+    },
+    {
+      "kind": "uniform",
+      "seed": 10,
+      "time_s": 0.06057054200209677,
+      "flips": 2910,
+      "cleanup_flips": 3,
+      "incircle_tests": 8800,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "uniform",
+      "seed": 11,
+      "time_s": 0.05819779197918251,
+      "flips": 2863,
+      "cleanup_flips": 0,
+      "incircle_tests": 8708,
+      "triangles": 1976,
+      "hull_size": 22
+    },
+    {
+      "kind": "uniform",
+      "seed": 12,
+      "time_s": 0.05988945800345391,
+      "flips": 2903,
+      "cleanup_flips": 2,
+      "incircle_tests": 8788,
+      "triangles": 1985,
+      "hull_size": 13
+    },
+    {
+      "kind": "uniform",
+      "seed": 13,
+      "time_s": 0.05841408303240314,
+      "flips": 2908,
+      "cleanup_flips": 2,
+      "incircle_tests": 8791,
+      "triangles": 1978,
+      "hull_size": 20
+    },
+    {
+      "kind": "uniform",
+      "seed": 14,
+      "time_s": 0.05917962500825524,
+      "flips": 2902,
+      "cleanup_flips": 2,
+      "incircle_tests": 8779,
+      "triangles": 1977,
+      "hull_size": 21
+    },
+    {
+      "kind": "uniform",
+      "seed": 15,
+      "time_s": 0.06399770802818239,
+      "flips": 3008,
+      "cleanup_flips": 6,
+      "incircle_tests": 8993,
+      "triangles": 1975,
+      "hull_size": 23
+    },
+    {
+      "kind": "uniform",
+      "seed": 16,
+      "time_s": 0.061500708980020136,
+      "flips": 2947,
+      "cleanup_flips": 4,
+      "incircle_tests": 8875,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "uniform",
+      "seed": 17,
+      "time_s": 0.05746145802550018,
+      "flips": 2906,
+      "cleanup_flips": 1,
+      "incircle_tests": 8789,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "uniform",
+      "seed": 18,
+      "time_s": 0.05999079195316881,
+      "flips": 2882,
+      "cleanup_flips": 4,
+      "incircle_tests": 8742,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "uniform",
+      "seed": 19,
+      "time_s": 0.0573377080145292,
+      "flips": 2899,
+      "cleanup_flips": 0,
+      "incircle_tests": 8775,
+      "triangles": 1975,
+      "hull_size": 23
+    },
+    {
+      "kind": "uniform",
+      "seed": 20,
+      "time_s": 0.060033957997802645,
+      "flips": 2913,
+      "cleanup_flips": 3,
+      "incircle_tests": 8804,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "uniform",
+      "seed": 21,
+      "time_s": 0.059727041982114315,
+      "flips": 2919,
+      "cleanup_flips": 2,
+      "incircle_tests": 8808,
+      "triangles": 1979,
+      "hull_size": 19
+    },
+    {
+      "kind": "uniform",
+      "seed": 22,
+      "time_s": 0.06351058295695111,
+      "flips": 2893,
+      "cleanup_flips": 2,
+      "incircle_tests": 8771,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "uniform",
+      "seed": 23,
+      "time_s": 0.06053166702622548,
+      "flips": 2836,
+      "cleanup_flips": 3,
+      "incircle_tests": 8644,
+      "triangles": 1985,
+      "hull_size": 13
+    },
+    {
+      "kind": "uniform",
+      "seed": 24,
+      "time_s": 0.06207187497057021,
+      "flips": 2953,
+      "cleanup_flips": 2,
+      "incircle_tests": 8884,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "uniform",
+      "seed": 25,
+      "time_s": 0.061303291004151106,
+      "flips": 2897,
+      "cleanup_flips": 0,
+      "incircle_tests": 8775,
+      "triangles": 1979,
+      "hull_size": 19
+    },
+    {
+      "kind": "uniform",
+      "seed": 26,
+      "time_s": 0.06333241699030623,
+      "flips": 2923,
+      "cleanup_flips": 2,
+      "incircle_tests": 8826,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "uniform",
+      "seed": 27,
+      "time_s": 0.06074362498475239,
+      "flips": 2960,
+      "cleanup_flips": 2,
+      "incircle_tests": 8899,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "uniform",
+      "seed": 28,
+      "time_s": 0.06382375000976026,
+      "flips": 2982,
+      "cleanup_flips": 5,
+      "incircle_tests": 8942,
+      "triangles": 1976,
+      "hull_size": 22
+    },
+    {
+      "kind": "uniform",
+      "seed": 29,
+      "time_s": 0.05823966703610495,
+      "flips": 2893,
+      "cleanup_flips": 1,
+      "incircle_tests": 8764,
+      "triangles": 1984,
+      "hull_size": 14
+    },
+    {
+      "kind": "clustered",
+      "seed": 0,
+      "time_s": 0.05688150000059977,
+      "flips": 2890,
+      "cleanup_flips": 0,
+      "incircle_tests": 8756,
+      "triangles": 1988,
+      "hull_size": 10
+    },
+    {
+      "kind": "clustered",
+      "seed": 1,
+      "error": "rebucket_after_split: vertex 928 lies on a spoke from inserted vertex 337 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 2,
+      "error": "rebucket_after_split: vertex 180 lies on a spoke from inserted vertex 738 (orient2d signs sa=0, sb=-1, sc=1)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 3,
+      "error": "rebucket_after_flip: vertex 77 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 4,
+      "error": "rebucket_after_flip: vertex 109 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 5,
+      "error": "rebucket_after_flip: vertex 179 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 6,
+      "error": "rebucket_after_split: vertex 909 lies on a spoke from inserted vertex 73 (orient2d signs sa=0, sb=-1, sc=1)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 7,
+      "error": "rebucket_after_flip: vertex 26 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 8,
+      "error": "rebucket_after_split: vertex 987 lies on a spoke from inserted vertex 131 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 9,
+      "time_s": 0.05835837498307228,
+      "flips": 2960,
+      "cleanup_flips": 0,
+      "incircle_tests": 8895,
+      "triangles": 1988,
+      "hull_size": 10
+    },
+    {
+      "kind": "clustered",
+      "seed": 10,
+      "error": "rebucket_after_split: vertex 28 lies on a spoke from inserted vertex 993 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 11,
+      "error": "rebucket_after_split: vertex 601 lies on a spoke from inserted vertex 762 (orient2d signs sa=1, sb=0, sc=-1)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 12,
+      "error": "rebucket_after_flip: vertex 977 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 13,
+      "error": "rebucket_after_split: vertex 700 lies on a spoke from inserted vertex 449 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 14,
+      "time_s": 0.057387333014048636,
+      "flips": 2953,
+      "cleanup_flips": 0,
+      "incircle_tests": 8888,
+      "triangles": 1989,
+      "hull_size": 9
+    },
+    {
+      "kind": "clustered",
+      "seed": 15,
+      "error": "rebucket_after_split: vertex 5 lies on a spoke from inserted vertex 172 (orient2d signs sa=0, sb=-1, sc=1)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 16,
+      "error": "rebucket_after_split: vertex 8 lies on a spoke from inserted vertex 73 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 17,
+      "error": "rebucket_after_split: vertex 438 lies on a spoke from inserted vertex 121 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 18,
+      "error": "rebucket_after_flip: vertex 53 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 19,
+      "error": "rebucket_after_flip: vertex 419 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 20,
+      "error": "rebucket_after_split: vertex 868 lies on a spoke from inserted vertex 272 (orient2d signs sa=0, sb=-1, sc=1)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 21,
+      "error": "rebucket_after_split: vertex 870 lies on a spoke from inserted vertex 308 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 22,
+      "error": "rebucket_after_split: vertex 795 lies on a spoke from inserted vertex 371 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 23,
+      "error": "rebucket_after_split: vertex 281 lies on a spoke from inserted vertex 982 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 24,
+      "error": "rebucket_after_split: vertex 45 lies on a spoke from inserted vertex 246 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 25,
+      "error": "rebucket_after_flip: vertex 990 lies on the new diagonal pd"
+    },
+    {
+      "kind": "clustered",
+      "seed": 26,
+      "error": "rebucket_after_split: vertex 895 lies on a spoke from inserted vertex 785 (orient2d signs sa=1, sb=0, sc=-1)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 27,
+      "error": "rebucket_after_split: vertex 384 lies on a spoke from inserted vertex 318 (orient2d signs sa=-1, sb=1, sc=0)"
+    },
+    {
+      "kind": "clustered",
+      "seed": 28,
+      "time_s": 0.05888191604753956,
+      "flips": 2901,
+      "cleanup_flips": 0,
+      "incircle_tests": 8785,
+      "triangles": 1987,
+      "hull_size": 11
+    },
+    {
+      "kind": "clustered",
+      "seed": 29,
+      "error": "rebucket_after_split: vertex 37 lies on a spoke from inserted vertex 83 (orient2d signs sa=0, sb=0, sc=0)"
+    },
+    {
+      "kind": "grid",
+      "seed": 0,
+      "time_s": 0.05742008297238499,
+      "flips": 2918,
+      "cleanup_flips": 5,
+      "incircle_tests": 8806,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "grid",
+      "seed": 1,
+      "time_s": 0.05910937499720603,
+      "flips": 2938,
+      "cleanup_flips": 1,
+      "incircle_tests": 8850,
+      "triangles": 1989,
+      "hull_size": 9
+    },
+    {
+      "kind": "grid",
+      "seed": 2,
+      "time_s": 0.05680345802102238,
+      "flips": 2888,
+      "cleanup_flips": 3,
+      "incircle_tests": 8755,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "grid",
+      "seed": 3,
+      "time_s": 0.06188945804024115,
+      "flips": 2952,
+      "cleanup_flips": 6,
+      "incircle_tests": 8880,
+      "triangles": 1984,
+      "hull_size": 14
+    },
+    {
+      "kind": "grid",
+      "seed": 4,
+      "time_s": 0.05791229201713577,
+      "flips": 2940,
+      "cleanup_flips": 0,
+      "incircle_tests": 8859,
+      "triangles": 1987,
+      "hull_size": 11
+    },
+    {
+      "kind": "grid",
+      "seed": 5,
+      "time_s": 0.06773804099066183,
+      "flips": 2967,
+      "cleanup_flips": 1,
+      "incircle_tests": 8911,
+      "triangles": 1985,
+      "hull_size": 13
+    },
+    {
+      "kind": "grid",
+      "seed": 6,
+      "time_s": 0.05767012503929436,
+      "flips": 2931,
+      "cleanup_flips": 3,
+      "incircle_tests": 8830,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "grid",
+      "seed": 7,
+      "time_s": 0.06747533299494535,
+      "flips": 2982,
+      "cleanup_flips": 2,
+      "incircle_tests": 8936,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "grid",
+      "seed": 8,
+      "time_s": 0.061640583036933094,
+      "flips": 2909,
+      "cleanup_flips": 6,
+      "incircle_tests": 8790,
+      "triangles": 1984,
+      "hull_size": 14
+    },
+    {
+      "kind": "grid",
+      "seed": 9,
+      "time_s": 0.06188475003000349,
+      "flips": 2914,
+      "cleanup_flips": 8,
+      "incircle_tests": 8796,
+      "triangles": 1987,
+      "hull_size": 11
+    },
+    {
+      "kind": "grid",
+      "seed": 10,
+      "time_s": 0.054487124958541244,
+      "flips": 2977,
+      "cleanup_flips": 1,
+      "incircle_tests": 8928,
+      "triangles": 1984,
+      "hull_size": 14
+    },
+    {
+      "kind": "grid",
+      "seed": 11,
+      "time_s": 0.05795970803592354,
+      "flips": 2874,
+      "cleanup_flips": 1,
+      "incircle_tests": 8729,
+      "triangles": 1984,
+      "hull_size": 14
+    },
+    {
+      "kind": "grid",
+      "seed": 12,
+      "time_s": 0.05792879202635959,
+      "flips": 2949,
+      "cleanup_flips": 11,
+      "incircle_tests": 8872,
+      "triangles": 1989,
+      "hull_size": 9
+    },
+    {
+      "kind": "grid",
+      "seed": 13,
+      "time_s": 0.06059445795835927,
+      "flips": 2991,
+      "cleanup_flips": 4,
+      "incircle_tests": 8956,
+      "triangles": 1984,
+      "hull_size": 14
+    },
+    {
+      "kind": "grid",
+      "seed": 14,
+      "time_s": 0.0556984159629792,
+      "flips": 2926,
+      "cleanup_flips": 1,
+      "incircle_tests": 8829,
+      "triangles": 1987,
+      "hull_size": 11
+    },
+    {
+      "kind": "grid",
+      "seed": 15,
+      "time_s": 0.057273584010545164,
+      "flips": 2871,
+      "cleanup_flips": 2,
+      "incircle_tests": 8722,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "grid",
+      "seed": 16,
+      "time_s": 0.06236187496688217,
+      "flips": 2953,
+      "cleanup_flips": 4,
+      "incircle_tests": 8879,
+      "triangles": 1985,
+      "hull_size": 13
+    },
+    {
+      "kind": "grid",
+      "seed": 17,
+      "time_s": 0.05789341597119346,
+      "flips": 2917,
+      "cleanup_flips": 5,
+      "incircle_tests": 8812,
+      "triangles": 1978,
+      "hull_size": 20
+    },
+    {
+      "kind": "grid",
+      "seed": 18,
+      "time_s": 0.06131987500702962,
+      "flips": 2866,
+      "cleanup_flips": 4,
+      "incircle_tests": 8715,
+      "triangles": 1985,
+      "hull_size": 13
+    },
+    {
+      "kind": "grid",
+      "seed": 19,
+      "time_s": 0.061465582984965295,
+      "flips": 2918,
+      "cleanup_flips": 4,
+      "incircle_tests": 8817,
+      "triangles": 1986,
+      "hull_size": 12
+    },
+    {
+      "kind": "grid",
+      "seed": 20,
+      "time_s": 0.05851158394943923,
+      "flips": 2900,
+      "cleanup_flips": 2,
+      "incircle_tests": 8783,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "grid",
+      "seed": 21,
+      "time_s": 0.05904904199996963,
+      "flips": 2875,
+      "cleanup_flips": 5,
+      "incircle_tests": 8724,
+      "triangles": 1987,
+      "hull_size": 11
+    },
+    {
+      "kind": "grid",
+      "seed": 22,
+      "time_s": 0.058349041966721416,
+      "flips": 2902,
+      "cleanup_flips": 1,
+      "incircle_tests": 8788,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "grid",
+      "seed": 23,
+      "time_s": 0.06257091701263562,
+      "flips": 2926,
+      "cleanup_flips": 3,
+      "incircle_tests": 8832,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "grid",
+      "seed": 24,
+      "time_s": 0.05939695896813646,
+      "flips": 2963,
+      "cleanup_flips": 4,
+      "incircle_tests": 8902,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "grid",
+      "seed": 25,
+      "time_s": 0.05837037501623854,
+      "flips": 2916,
+      "cleanup_flips": 3,
+      "incircle_tests": 8806,
+      "triangles": 1987,
+      "hull_size": 11
+    },
+    {
+      "kind": "grid",
+      "seed": 26,
+      "time_s": 0.05765629198867828,
+      "flips": 2985,
+      "cleanup_flips": 1,
+      "incircle_tests": 8945,
+      "triangles": 1985,
+      "hull_size": 13
+    },
+    {
+      "kind": "grid",
+      "seed": 27,
+      "time_s": 0.05925262498203665,
+      "flips": 2889,
+      "cleanup_flips": 2,
+      "incircle_tests": 8753,
+      "triangles": 1985,
+      "hull_size": 13
+    },
+    {
+      "kind": "grid",
+      "seed": 28,
+      "time_s": 0.062776250008028,
+      "flips": 2846,
+      "cleanup_flips": 10,
+      "incircle_tests": 8677,
+      "triangles": 1987,
+      "hull_size": 11
+    },
+    {
+      "kind": "grid",
+      "seed": 29,
+      "time_s": 0.059874750033486634,
+      "flips": 2903,
+      "cleanup_flips": 7,
+      "incircle_tests": 8781,
+      "triangles": 1986,
+      "hull_size": 12
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 0,
+      "time_s": 0.07599766697967425,
+      "flips": 2983,
+      "cleanup_flips": 23,
+      "incircle_tests": 8947,
+      "triangles": 1978,
+      "hull_size": 20
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 1,
+      "time_s": 0.07780237501719967,
+      "flips": 2854,
+      "cleanup_flips": 22,
+      "incircle_tests": 8688,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 2,
+      "time_s": 0.06621054100105539,
+      "flips": 2868,
+      "cleanup_flips": 16,
+      "incircle_tests": 8699,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 3,
+      "time_s": 0.07370191701920703,
+      "flips": 2964,
+      "cleanup_flips": 17,
+      "incircle_tests": 8901,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 4,
+      "time_s": 0.06889970798511058,
+      "flips": 2915,
+      "cleanup_flips": 17,
+      "incircle_tests": 8806,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 5,
+      "time_s": 0.07279245799873024,
+      "flips": 2889,
+      "cleanup_flips": 13,
+      "incircle_tests": 8758,
+      "triangles": 1979,
+      "hull_size": 19
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 6,
+      "time_s": 0.07805666595231742,
+      "flips": 2877,
+      "cleanup_flips": 17,
+      "incircle_tests": 8735,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 7,
+      "time_s": 0.06910212495131418,
+      "flips": 2962,
+      "cleanup_flips": 14,
+      "incircle_tests": 8902,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 8,
+      "time_s": 0.08088845800375566,
+      "flips": 2811,
+      "cleanup_flips": 24,
+      "incircle_tests": 8602,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 9,
+      "time_s": 0.07423162501072511,
+      "flips": 2876,
+      "cleanup_flips": 19,
+      "incircle_tests": 8731,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 10,
+      "time_s": 0.07633304101182148,
+      "flips": 2877,
+      "cleanup_flips": 18,
+      "incircle_tests": 8735,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 11,
+      "time_s": 0.07157283299602568,
+      "flips": 2945,
+      "cleanup_flips": 20,
+      "incircle_tests": 8865,
+      "triangles": 1978,
+      "hull_size": 20
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 12,
+      "time_s": 0.07225337496493012,
+      "flips": 2835,
+      "cleanup_flips": 12,
+      "incircle_tests": 8656,
+      "triangles": 1976,
+      "hull_size": 22
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 13,
+      "time_s": 0.07655616704141721,
+      "flips": 2991,
+      "cleanup_flips": 15,
+      "incircle_tests": 8954,
+      "triangles": 1978,
+      "hull_size": 20
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 14,
+      "time_s": 0.06764037499669939,
+      "flips": 2846,
+      "cleanup_flips": 17,
+      "incircle_tests": 8672,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 15,
+      "time_s": 0.0721356249996461,
+      "flips": 3053,
+      "cleanup_flips": 16,
+      "incircle_tests": 9082,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 16,
+      "time_s": 0.07006187498336658,
+      "flips": 2903,
+      "cleanup_flips": 20,
+      "incircle_tests": 8786,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 17,
+      "time_s": 0.07431312499102205,
+      "flips": 2972,
+      "cleanup_flips": 23,
+      "incircle_tests": 8922,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 18,
+      "time_s": 0.0716730419662781,
+      "flips": 2999,
+      "cleanup_flips": 15,
+      "incircle_tests": 8976,
+      "triangles": 1983,
+      "hull_size": 15
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 19,
+      "time_s": 0.07345954101765528,
+      "flips": 2963,
+      "cleanup_flips": 15,
+      "incircle_tests": 8901,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 20,
+      "time_s": 0.07321279199095443,
+      "flips": 2995,
+      "cleanup_flips": 18,
+      "incircle_tests": 8966,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 21,
+      "time_s": 0.07246354199014604,
+      "flips": 2942,
+      "cleanup_flips": 20,
+      "incircle_tests": 8861,
+      "triangles": 1977,
+      "hull_size": 21
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 22,
+      "time_s": 0.07672404102049768,
+      "flips": 2925,
+      "cleanup_flips": 17,
+      "incircle_tests": 8832,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 23,
+      "time_s": 0.07870341697707772,
+      "flips": 3100,
+      "cleanup_flips": 18,
+      "incircle_tests": 9173,
+      "triangles": 1980,
+      "hull_size": 18
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 24,
+      "time_s": 0.07447933300863951,
+      "flips": 3131,
+      "cleanup_flips": 18,
+      "incircle_tests": 9237,
+      "triangles": 1971,
+      "hull_size": 27
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 25,
+      "time_s": 0.07394908298738301,
+      "flips": 3020,
+      "cleanup_flips": 14,
+      "incircle_tests": 9024,
+      "triangles": 1982,
+      "hull_size": 16
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 26,
+      "time_s": 0.07316441601142287,
+      "flips": 2869,
+      "cleanup_flips": 21,
+      "incircle_tests": 8719,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 27,
+      "time_s": 0.0726839589769952,
+      "flips": 2774,
+      "cleanup_flips": 21,
+      "incircle_tests": 8523,
+      "triangles": 1981,
+      "hull_size": 17
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 28,
+      "time_s": 0.07931379094952717,
+      "flips": 3076,
+      "cleanup_flips": 22,
+      "incircle_tests": 9128,
+      "triangles": 1976,
+      "hull_size": 22
+    },
+    {
+      "kind": "near-collinear",
+      "seed": 29,
+      "time_s": 0.07111037499271333,
+      "flips": 3023,
+      "cleanup_flips": 20,
+      "incircle_tests": 9028,
+      "triangles": 1974,
+      "hull_size": 24
+    }
+  ],
+  "failure_rates": {
+    "uniform": 0.0,
+    "clustered": 0.8666666666666667,
+    "grid": 0.0,
+    "near-collinear": 0.0
+  }
+}
